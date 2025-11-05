@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Шпаргалка: Россия XV–XVII вв — правители и ключевые события</title>
+
+<!-- Inter font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg1: rgba(255,255,255,0.06);
+  --bg2: rgba(255,255,255,0.03);
+  --glass-border: rgba(255,255,255,0.12);
+  --accent1: linear-gradient(135deg,#6b5cff, #4ec2ff);
+  --text: #e7eefc;
+  --muted: #b9c6d9;
+  --card-shadow: 0 6px 18px rgba(7,10,25,0.6);
+  --glass: rgba(255,255,255,0.04);
+  --radius: 14px;
+  max-width: 1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(78,194,255,0.06), transparent 8%),
+              radial-gradient(1000px 500px at 90% 90%, rgba(107,92,255,0.06), transparent 8%),
+              linear-gradient(180deg,#071029 0%, #031022 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:28px;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:20px;
+}
+
+/* layout container */
+.container{
+  width:100%;
+  max-width:1100px;
+  display:grid;
+  grid-template-columns: 320px 1fr;
+  gap:20px;
+  align-items:start;
+}
+
+/* left column (menu / toc) */
+.sidebar{
+  position:sticky;
+  top:28px;
+  align-self:start;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow: var(--card-shadow);
+  backdrop-filter: blur(8px) saturate(1.1);
+}
+
+/* hero / content */
+.main{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  padding:22px;
+  box-shadow: var(--card-shadow);
+  backdrop-filter: blur(8px);
+}
+
+/* top nav (desktop) */
+.top-nav{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-bottom:12px;
+}
+.top-nav a{
+  text-decoration:none;
+  font-weight:600;
+  color:var(--text);
+  background:linear-gradient(180deg, rgba(255,255,255,0.018), rgba(255,255,255,0.01));
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 4px 10px rgba(7,10,25,0.45);
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.top-nav a:hover{transform:translateY(-3px); box-shadow: 0 10px 24px rgba(7,10,25,0.55);}
+
+/* search */
+.search{
+  display:flex;
+  gap:8px;
+  margin-bottom:14px;
+}
+.search input{
+  flex:1;
+  padding:10px 12px;
+  border-radius:10px;
+  background:var(--bg2);
+  border:1px solid rgba(255,255,255,0.03);
+  color:var(--text);
+  outline:none;
+}
+.search button{
+  padding:10px 12px;
+  border-radius:10px;
+  border: none;
+  background:var(--accent1);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* cards */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+  border-radius:12px;
+  padding:14px;
+  border:1px solid rgba(255,255,255,0.03);
+  margin-bottom:12px;
+}
+.card h2{margin:0 0 8px 0; font-size:18px}
+.card p{margin:0; color:var(--muted); font-size:14px}
+
+/* ruler list */
+.rulers{display:grid; gap:10px;}
+.ruler{
+  padding:10px;
+  border-radius:10px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.02);
+}
+.ruler h3{margin:0 0 6px 0; font-size:15px}
+.ruler ul{margin:0; padding-left:18px; color:var(--muted); font-size:14px}
+
+/* content headings */
+.section{
+  margin-bottom:18px;
+}
+.section h1{margin:0 0 8px 0; font-size:20px}
+.section h3{margin:8px 0 6px 0; font-size:16px}
+
+/* bottom nav for mobile (hidden on desktop) */
+.bottom-nav{
+  display:none;
+  position:fixed;
+  left:50%;
+  transform:translateX(-50%);
+  bottom:12px;
+  width: min(720px, calc(100% - 24px));
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.06);
+  padding:8px;
+  border-radius:14px;
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  z-index:80;
+  box-shadow: 0 18px 40px rgba(2,6,20,0.7);
+  backdrop-filter: blur(8px);
+}
+.bottom-nav a{
+  flex:1;
+  text-align:center;
+  text-decoration:none;
+  padding:8px 6px;
+  border-radius:10px;
+  color:var(--text);
+  font-weight:600;
+}
+
+/* utilities */
+.controls{display:flex; gap:8px; margin-bottom:8px; flex-wrap:wrap;}
+.btn{
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.04);
+  background:transparent;
+  color:var(--text);
+  cursor:pointer;
+}
+.btn.ghost{background:transparent}
+.btn.primary{background:var(--accent1); color:#042; border:none; font-weight:700}
+
+/* responsive */
+@media (max-width:900px){
+  .container{grid-template-columns: 1fr; padding-bottom:120px}
+  .sidebar{position:static}
+  .top-nav{display:none}
+  .bottom-nav{display:flex}
+  body{padding:16px}
+}
+
+/* small niceties */
+.kv{display:flex; gap:8px; font-size:13px; color:var(--muted); margin-top:8px; flex-wrap:wrap}
+.small{font-size:13px; color:var(--muted)}
+.copy{
+  float:right;
+  font-size:12px;
+  opacity:0.85;
+  cursor:pointer;
+  background:transparent;
+  border:none;
+  color:var(--muted);
+}
+pre.code{
+  background: rgba(10,12,20,0.35);
+  padding:12px;
+  border-radius:10px;
+  overflow:auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+  color:#dfefff;
+  border:1px solid rgba(255,255,255,0.03);
+  font-size:13px;
+}
+.footer-note{font-size:13px; color:var(--muted); margin-top:10px}
+</style>
+</head>
+<body>
+<div class="container" role="main">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-label="Навигация">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+      <div style="width:44px;height:44px;border-radius:10px;background:var(--bg1);display:flex;align-items:center;justify-content:center;font-weight:700">
+        Ш
+      </div>
+      <div>
+        <div style="font-weight:700">Шпаргалка: Россия XV–XVII вв</div>
+        <div class="small">правители, реформы, бунты</div>
+      </div>
+    </div>
+
+    <nav class="top-nav" aria-label="Содержание">
+      <a href="#rulers">Правители</a>
+      <a href="#sudebnik">Судебник 1497</a>
+      <a href="#zakreposhchenie">Закрепощение</a>
+      <a href="#izbrana-rada">Реформы Избранной рады</a>
+      <a href="#oprichnina">Опричнина</a>
+      <a href="#vnesh">Внешняя политика Ивана IV</a>
+      <a href="#smuta">Смутное время</a>
+      <a href="#opolchenie">Народное ополчение</a>
+      <a href="#bounty-17c">Бунты XVII века</a>
+      <a href="#levoberezh">Присоединение Левобережья</a>
+    </nav>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <strong>Быстрый поиск</strong>
+        <button class="copy" id="copyAllBtn" title="Скопировать всю шпаргалку">копировать</button>
+      </div>
+      <div class="kv">
+        <div class="small">Тема · Даты · Ключевые факты</div>
+      </div>
+      <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" onclick="printDoc()">Печать</button>
+        <button class="btn" onclick="toggleAll('expand')">Развернуть всё</button>
+        <button class="btn" onclick="toggleAll('collapse')">Свернуть всё</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:700;margin-bottom:8px">Конфиги (ESLint / Prettier)</div>
+      <div class="small" style="margin-bottom:8px">Скачать / скопировать готовые файлы конфигурации</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" onclick="downloadFile('.eslintrc.json', eslintrc)">Скачать ESLint</button>
+        <button class="btn" onclick="copyText(eslintrc)">Копировать ESLint</button>
+        <button class="btn" onclick="downloadFile('.prettierrc', prettierrc)">Скачать Prettier</button>
+        <button class="btn" onclick="copyText(prettierrc)">Копировать Prettier</button>
+      </div>
+      <div class="footer-note">ESLint — базовый конфиг для проектов на JS/HTML. Подправь под свой стек.</div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:700;margin-bottom:8px">Легенда</div>
+      <div class="small">Нажми на заголовок раздела, чтобы свернуть/развернуть. На телефоне — нижняя панель заменяет меню.</div>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main" id="printable">
+    <div style="display:flex;justify-content:space-between;gap:14px;align-items:center;margin-bottom:8px">
+      <div>
+        <h1 style="margin:0 0 6px 0">Шпаргалка: Россия XV–XVII вв</h1>
+        <div class="small">Кратко о правителях, реформах, опричнине, Смуте и бунтах — для подготовки и быстрого повторения.</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-weight:700">Формат</div>
+        <div class="small">Одностраничный, адаптивный</div>
+      </div>
+    </div>
+
+    <!-- controls -->
+    <div class="controls" style="margin-bottom:12px">
+      <input id="filterInput" placeholder="Найти слово в шпаргалке (напр. 'опри')" style="padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:var(--text);width:100%">
+      <button class="btn primary" onclick="highlightSearch()">Найти</button>
+      <button class="btn" onclick="clearSearch()">Сбросить</button>
+    </div>
+
+    <!-- RULERS -->
+    <section id="rulers" class="section card" data-open>
+      <h1>Правители (3 факта про каждого)</h1>
+      <div class="rulers">
+        <div class="ruler" id="r-ivan3">
+          <h3>Иван III (1462–1505)</h3>
+          <ul>
+            <li>Обрёл независимость от Орды — стояние на Угре (1480).</li>
+            <li>Принял титул «Государь всея Руси», двуглавый орёл как символ власти.</li>
+            <li>Судебник 1497 — первый единый свод законов.</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-vas3">
+          <h3>Василий III (1505–1533)</h3>
+          <ul>
+            <li>Завершил присоединение земель: Псков (1510), Смоленск (1514), Рязань (1521).</li>
+            <li>Усилил централизацию власти, опора на дворянство и церковь.</li>
+            <li>Отец Ивана IV; маргинальное значение Елены Глинской как регентши позже.</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-elena">
+          <h3>Елена Глинская (регентша 1533–1538)</h3>
+          <ul>
+            <li>Провела денежную реформу — единая копейка.</li>
+            <li>Борьба с уделами и централизация власти.</li>
+            <li>Начало работ по Китай-городу в Москве.</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-ivan4">
+          <h3>Иван IV Грозный (1547–1584)</h3>
+          <ul>
+            <li>Первый русский царь (коронация 1547).</li>
+            <li>Реформы Избранной рады (приоритет: приказы, земские соборы), затем опричнина.</li>
+            <li>Ливонская война, присоединение Казани (1552) и Астрахани (1556).</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-fedor1">
+          <h3>Фёдор Иоаннович (1584–1598)</h3>
+          <ul>
+            <li>Формально царь; реальная власть у Бориса Годунова.</li>
+            <li>Пасмурный период — экономические и династические проблемы.</li>
+            <li>Продолжение освоения Сибири (эпоха Ермака — итоговые изменения).</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-boris">
+          <h3>Борис Годунов (1598–1605)</h3>
+          <ul>
+            <li>Избран Земским собором — первый «избранный» царь.</li>
+            <li>Кризис экономики: голод 1601–1603, ослабление власти.</li>
+            <li>Появление социальных конфликтов, предтеча Смуты.</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-mikhail">
+          <h3>Михаил Фёдорович (1613–1645)</h3>
+          <ul>
+            <li>Избран Земским собором, восстановление порядка после Смуты.</li>
+            <li>Восстановление экономики и государственности.</li>
+            <li>Деулинское перемирие 1618 с Польшей (частичная потеря западных земель).</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-alexey">
+          <h3>Алексей Михайлович (1645–1676)</h3>
+          <ul>
+            <li>Соборное уложение 1649 — юридическое оформление крепостного права.</li>
+            <li>Централизация власти; внешняя политика и экспансия.</li>
+            <li>Крупные народные бунты: Соляной (1648), Медный (1662), Разин (1670–1671).</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-fedor2">
+          <h3>Фёдор Алексеевич (1676–1682)</h3>
+          <ul>
+            <li>Реформы администрации и армии, начало модернизаций.</li>
+            <li>Ослабление местничества (частичные шаги).</li>
+            <li>Развитие школ: Славяно-греко-латинские учения.</li>
+          </ul>
+        </div>
+
+        <div class="ruler" id="r-sofya">
+          <h3>Софья Алексеевна (правила 1682–1689)</h3>
+          <ul>
+            <li>Регентство при малолетних Иване V и Петре I.</li>
+            <li>Опора на стрельцов и боярские группировки.</li>
+            <li>Вечный мир с Польшей 1686 — закрепление позиций России в регионе.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Topics -->
+    <section id="sudebnik" class="section card" data-open>
+      <h1>1. Судебник Ивана III (1497)</h1>
+      <p class="small">Ключевые тезисы:</p>
+      <ul>
+        <li>Первый единый свод общегосударственных законов.</li>
+        <li>Установлен <strong>Юрьев день</strong> — крестьяне могли переходить к другому помещику только 1 раз в год (срок и порядок перехода).</li>
+        <li>Упорядочил судопроизводство, наказания, обязанности сословий.</li>
+      </ul>
+    </section>
+
+    <section id="zakreposhchenie" class="section card" data-open>
+      <h1>2. Этапы закрепощения крестьян</h1>
+      <p class="small">Кратко по этапам:</p>
+      <ol>
+        <li><strong>1497 — Судебник Ивана III</strong>: ввод Юрьева дня — начало ограничения перехода.</li>
+        <li><strong>1581 — Заповедные лета (Иван IV)</strong>: временный запрет ухода крестьян с земли в определённые годы.</li>
+        <li><strong>1597 — Указ о урочных летах (Фёдор Иоаннович)</strong>: установлен срок сыска беглых — 5 лет.</li>
+        <li><strong>1649 — Соборное уложение (Алексей Михайлович)</strong>: бессрочный сыск беглых — юридическое закрепощение.</li>
+      </ol>
+    </section>
+
+    <section id="izbrana-rada" class="section card" data-open>
+      <h1>3. Реформы Избранной рады (1550-е — 1560-е)</h1>
+      <ul>
+        <li>Создание приказной системы (административные органы).</li>
+        <li>Созыв земских соборов — консультации с крупными слоями общества.</li>
+        <li>Военная реформа — создание стрельцов; Стоглавый собор 1551 — церковная унификация.</li>
+      </ul>
+    </section>
+
+    <section id="oprichnina" class="section card" data-open>
+      <h1>4. Опричнина (1565–1572)</h1>
+      <ul>
+        <li>Царь разделил страну: опричнина (личные владения Ивана IV) и земщина.</li>
+        <li>Опричники — вооружённый корпус, репрессии против бояр, конфискации.</li>
+        <li>Разорение Новгорода (1570) — пример жестокости и экономического ущерба.</li>
+      </ul>
+    </section>
+
+    <section id="vnesh" class="section card" data-open>
+      <h1>5. Внешняя политика Ивана Грозного</h1>
+      <ul>
+        <li>Завоевание Казани (1552) и Астрахани (1556) — освоение Волги и края Поволжья.</li>
+        <li>Ливонская война (1558–1583) — попытка выхода к Балтийскому морю (итог — в целом неудача, истощение ресурсов).</li>
+        <li>Освоение Сибири (начало экспансии после походов Ермака).</li>
+      </ul>
+    </section>
+
+    <section id="smuta" class="section card" data-open>
+      <h1>6. Этапы Смутного времени (1598–1613)</h1>
+      <ol>
+        <li>Смерть династии Рюриковичей — династический кризис.</li>
+        <li>Восстания, Лжедмитрии (I и II), Борьба за власть и иностранная интервенция (поляки).</li>
+        <li>Народные ополчения и избрание Михаила Романова (1613) — восстановление власти.</li>
+      </ol>
+    </section>
+
+    <section id="opolchenie" class="section card" data-open>
+      <h1>7. Народное ополчение (1611–1612)</h1>
+      <ul>
+        <li><strong>Первое ополчение (1611)</strong> — П. Ляпунов и другие — внутренние распри — неудачно.</li>
+        <li><strong>Второе ополчение (1612)</strong> — Кузьма Минин и князь Дмитрий Пожарский — освободили Москву от поляков.</li>
+        <li>Итогом — консолидированное восстановление государственного управления и выбор Михаила Романова.</li>
+      </ul>
+    </section>
+
+    <section id="bounty-17c" class="section card" data-open>
+      <h1>8. Народные восстания XVII века</h1>
+      <ul>
+        <li><strong>Соляной бунт (1648)</strong> — протест против налога на соль и роста цен.</li>
+        <li><strong>Медный бунт (1662)</strong> — из-за обесценивания медных монет, экономический кризис.</li>
+        <li><strong>Восстание Степана Разина (1670–1671)</strong> — казацко-крестьянское движение против помещиков и власти; жестоко подавлено.</li>
+      </ul>
+    </section>
+
+    <section id="bunts-alexey" class="section card" data-open>
+      <h1>9. Бунты при Алексее Михайловиче — сущность и годы</h1>
+      <ul>
+        <li><strong>Соляной бунт</strong> — 1648: причина — налог на соль и экономическое недовольство.</li>
+        <li><strong>Медный бунт</strong> — 1662: причина — выпуск медных денег, инфляция и падение покупательной способности.</li>
+        <li><strong>Восстание Разина</strong> — 1670–1671: масштабное движение южных казаков и крестьян против феодального гнета.</li>
+      </ul>
+    </section>
+
+    <section id="levoberezh" class="section card" data-open>
+      <h1>10. Присоединение Левобережной Украины — кратко</h1>
+      <p class="small">Ключевые даты и факты:</p>
+      <ul>
+        <li><strong>1654 — Переяславская рада</strong>: Богдан Хмельницкий присягнул на верность московскому царю; начало перехода под протекторат.</li>
+        <li><strong>1654–1667</strong> — русско-польская война за украинские земли.</li>
+        <li><strong>1667 — Андрусовское перемирие</strong>: формальное закрепление раздела — Левобережная Украина и Киев переходят к России на условиях перемирия.</li>
+      </ul>
+
+      <div style="margin-top:8px">
+        <strong>3 факта про ключевых правителей (коротко):</strong>
+        <ul>
+          <li><strong>Богдан Хмельницкий</strong> — лидер казацкого восстания 1648; инициировал Переяславскую раду 1654.</li>
+          <li><strong>Алексей Михайлович</strong> — правитель, при котором оформилось закрепощение; принимал участие в переговорах и войнах за украинские территории.</li>
+          <li><strong>Михаил Фёдорович</strong> — избран после Смуты; в его правление происходили межгосударственные договоры (Деулинское перемирие 1618), которые впоследствии влияли на границы и отношения с Польшей.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div style="margin-top:12px" class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Как использовать</strong>
+          <div class="small">Найди раздел → разверни → учи по пунктам. На телефоне используй нижнюю панель.</div>
+        </div>
+        <div style="text-align:right">
+          <div class="small">Версия: 1.0</div>
+          <div class="small">Автор: автоген. шпаргалка</div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- bottom nav for mobile -->
+<nav class="bottom-nav" aria-label="Мобильная навигация" role="navigation">
+  <a href="#rulers">Правители</a>
+  <a href="#zakreposhchenie">Закрепощение</a>
+  <a href="#smuta">Смута</a>
+  <a href="#levoberezh">Украина</a>
+</nav>
+
+<!-- Embedded config files as JS strings for download/copy -->
+<script>
+const eslintrc = `{
+  "env": {
+    "browser": true,
+    "es2021": true
+  },
+  "extends": [
+    "eslint:recommended"
+  ],
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  },
+  "rules": {
+    "no-unused-vars": ["warn", { "args": "none", "vars": "local" }],
+    "no-console": "off",
+    "semi": ["error", "always"],
+    "quotes": ["error", "single"]
+  }
+}`;
+
+const prettierrc = `{
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "arrowParens": "avoid"
+}`;
+
+/* download helper */
+function downloadFile(filename, content){
+  const blob = new Blob([content], {type: 'application/json;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+/* copy helper */
+async function copyText(text){
+  try{
+    await navigator.clipboard.writeText(text);
+    alert('Скопировано в буфер обмена');
+  }catch(e){
+    prompt('Скопируйте вручную:', text);
+  }
+}
+
+/* print */
+function printDoc(){
+  window.print();
+}
+
+/* expand / collapse */
+function toggleAll(mode){
+  const sections = document.querySelectorAll('.section');
+  sections.forEach(s=>{
+    if(mode==='collapse'){
+      s.dataset.open = 'false';
+      s.style.maxHeight = '40px';
+      s.style.overflow = 'hidden';
+    }else{
+      s.dataset.open = 'true';
+      s.style.maxHeight = '';
+      s.style.overflow = '';
+    }
+  });
+}
+
+/* make sections collapsible by click on heading */
+document.addEventListener('click', (e)=>{
+  const h = e.target.closest('.section h1, .section h3');
+  if(h){
+    const sec = h.closest('.section');
+    if(!sec) return;
+    const open = sec.dataset.open === 'true' || !sec.dataset.open;
+    if(open){
+      sec.dataset.open = 'false';
+      sec.style.maxHeight = '40px';
+      sec.style.overflow = 'hidden';
+    }else{
+      sec.dataset.open = 'true';
+      sec.style.maxHeight = '';
+      sec.style.overflow = '';
+    }
+  }
+});
+
+/* initial collapse for long content (desktop-friendly) */
+document.querySelectorAll('.section').forEach((s,i)=>{
+  // keep first two expanded
+  if(i>1){
+    s.dataset.open = 'false';
+    s.style.maxHeight = '40px';
+    s.style.overflow = 'hidden';
+  } else {
+    s.dataset.open = 'true';
+  }
+});
+
+/* search highlight */
+function highlightSearch(){
+  const q = document.getElementById('filterInput').value.trim();
+  if(!q){ clearSearch(); return; }
+  clearSearch();
+  const regex = new RegExp(q, 'ig');
+  const nodes = document.querySelectorAll('.main .card, .main .ruler, .main .section');
+  let found = 0;
+  nodes.forEach(n=>{
+    if(regex.test(n.innerText)){
+      n.style.boxShadow = '0 10px 30px rgba(78,194,255,0.08), 0 4px 12px rgba(107,92,255,0.04)';
+      n.style.border = '1px solid rgba(78,194,255,0.14)';
+      found++;
+    } else {
+      // dim others slightly
+      n.style.opacity = '0.9';
+    }
+  });
+  alert(found ? `Найдено в ${found} блоках` : 'Ничего не найдено');
+}
+
+function clearSearch(){
+  document.querySelectorAll('.main .card, .main .ruler, .main .section').forEach(n=>{
+    n.style.boxShadow = '';
+    n.style.border = '1px solid rgba(255,255,255,0.03)';
+    n.style.opacity = '1';
+  });
+}
+
+/* copy whole cheatsheet text */
+document.getElementById('copyAllBtn').addEventListener('click', async ()=>{
+  const text = document.getElementById('printable').innerText;
+  try{
+    await navigator.clipboard.writeText(text);
+    alert('Вся шпаргалка скопирована в буфер обмена');
+  }catch(e){
+    prompt('Скопируйте вручную:', text);
+  }
+});
+
+/* Accessibility: focus outline for keyboard users */
+document.body.addEventListener('keydown', (e)=>{
+  if(e.key === 'Tab') document.body.classList.add('show-focus');
+});
+
+</script>
+</body>
+</html>
